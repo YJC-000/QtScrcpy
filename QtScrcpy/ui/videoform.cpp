@@ -1062,7 +1062,7 @@ void VideoForm::dropEvent(QDropEvent *event)
             continue;
         }
 
-        if (fileInfo.isFile() && fileInfo.suffix() == "apk") {
+        if (fileInfo.isFile() && fileInfo.suffix().compare("apk", Qt::CaseInsensitive) == 0) {
             emit device->installApkRequest(file);
             continue;
         }

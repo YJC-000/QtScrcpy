@@ -18,7 +18,7 @@
 #define COMMON_TITLE_DEF QCoreApplication::applicationName()
 
 #define COMMON_PUSHFILE_KEY "PushFilePath"
-#define COMMON_PUSHFILE_DEF "/sdcard/"
+#define COMMON_PUSHFILE_DEF "/sdcard/QtScrcpy/"
 
 #define COMMON_SERVER_PATH_KEY "ServerPath"
 #define COMMON_SERVER_PATH_DEF "/data/local/tmp/scrcpy-server.jar"
